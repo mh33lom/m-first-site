@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор Случайных Оправданий</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            background-color: #f0f2f5;
+        }
+        .box {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        #excuse {
+            font-size: 20px;
+            font-weight: bold;
+            color: #ff4757;
+            margin: 30px 0;
+        }
+        button {
+            background-color: #2ed573;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #26af5f;
+        }
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Генератор отмазок v1.0</h1>
+        <p id="excuse">Нажми на кнопку ниже 👇</p>
+        <button onclick="getExcuse()">Получить оправдание</button>
+
+    </div>
+<script>
+    const excuses = [
+    "Мой кот заблокировал мне доступ к клавиатуре.",
+    "Я попал во временную петлю по дороге к компьютеру.",
+    "НЛО похитило моё домашнее задание, но обещало вернуть.",
+    "Я случайно удалил интернет.",
+    "Мой будильник объявил забастовку."
+];
+
+function getExcuse() {
+    // Выбираем случайный номер отмазки
+    const randomIndex = Math.floor(Math.random() * excuses.length);
+    // Находим абзац по его ID "excuse" и меняем в нём текст
+    document.getElementById("excuse").innerText = excuses[randomIndex];
+}
+
+</script>
+
+
+
+
+</body>
+</html>
